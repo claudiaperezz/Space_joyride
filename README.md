@@ -11,7 +11,7 @@ Space Joyride es un runner lateral 2.5D desarrollado en Unity en el que el jugad
 
 - [Historias de usuario (PDF)](historia_usuario.pdf)
 - [Diagrama UML inicial (PDF)](UML.pdf)
-- [Diagrama UML final (draw.io)](UML_final.drawio.drawio)
+- [Diagrama UML final (draw.io)](UML_final.pdf)
 - [Informe final de desarrollo (PDF)](informe_final.pdf)
 
   
