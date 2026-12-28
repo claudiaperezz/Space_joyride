@@ -1,0 +1,32 @@
+####################################
+# Unity (solo lo necesario)
+####################################
+
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+####################################
+# Visual Studio / IDE
+####################################
+
+.vs/
+.vscode/
+.idea/
+
+*.csproj
+*.sln
+*.vsconfig
+*.user
+*.userprefs
+
+####################################
+# Sistema
+####################################
+
+.DS_Store
+Thumbs.db
