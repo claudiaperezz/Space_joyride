@@ -1,7 +1,5 @@
 # Space Joyride
 
-![An astronaut dodging lasers and missiles, with a drone behind](docs/cover.png)
-
 A side-scrolling game made with Unity. You are an astronaut who never stops moving forward, chased by a drone and surrounded by lasers, while everything gets faster and faster.
 
 ![Unity](https://img.shields.io/badge/Unity-6000.2-black?logo=unity) ![C#](https://img.shields.io/badge/C%23-21%20scripts-512BD4)
